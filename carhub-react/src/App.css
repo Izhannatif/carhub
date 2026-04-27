@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Parkinsans:wght@300..800&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.raleway{
+  font-family: "Raleway", sans-serif !important;
+}
+
+.parkin{
+  font-family: "Parkinsans", sans-serif !important;
+}
+table *, .ant-modal *{
+  font-family: "Parkinsans", sans-serif !important;
+}
+body{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  background-color: #f1f1f1;
+}
+
+.login-page{
+  /* background: url(./assets/ssscribble.svg) ; */
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+input[type=file]::file-selector-button {
+  border: 1px solid #303030;
+  border-radius: .2em;
+  background-color: transparent;
+  padding: 4px 8px;
+  border-radius: 100px;
+  transition: 1s;
+  color: #0f172a;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+input[type="file"]{
+  font-size: 0.9rem;
+}
